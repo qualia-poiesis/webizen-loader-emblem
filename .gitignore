@@ -1,0 +1,9 @@
+target/
+*.tmp
+*.log
+.synth/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+webizen-world-import/

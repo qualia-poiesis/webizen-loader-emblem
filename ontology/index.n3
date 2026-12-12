@@ -1,0 +1,9 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://qualia.poiesis.org/entities/webizen-loader-emblem> a poiesis:MadeWorldArtefact ;
+    dct:title "Webizen Human-Centric Sanctuary Kinetic Emblem" ;
+    ocs:epistemicClass "Empirical" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/webizen-loader-emblem#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/webizen-loader-emblem#socket-stocking-aref> .

@@ -1,0 +1,16 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://qualia.poiesis.org/entities/webizen-loader-emblem> a poiesis:MadeWorldArtefact ;
+    dct:title "Webizen Human-Centric Sanctuary Kinetic Emblem" ;
+    ocs:epistemicClass "Empirical" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/webizen-loader-emblem#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/webizen-loader-emblem#socket-stocking-aref> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/webizen-loader-emblem#socket_entry_or_mount> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/webizen-loader-emblem#socket_provenance_plaque> ;
+    poiesis:curbMassKg "88.0"^^xsd:decimal ;
+    poiesis:groundContact "plinth_or_tyre_y_0" ;
+    poiesis:epochFrom 2013 ;
+    poiesis:epochTo 2026 .

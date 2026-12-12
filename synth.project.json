@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "webizen-loader-emblem",
+  "domain": "made_world",
+  "work_packet": "WEBIZEN-LOADER-V2",
+  "entity_iri": "https://qualia.poiesis.org/entities/webizen-loader-emblem",
+  "entry_source": "source/webizen-loader-emblem.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
