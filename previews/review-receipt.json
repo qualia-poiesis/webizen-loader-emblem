@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 62720,
-    "path": "\\\\?\\C:\\github\\poiesis\\webizen-loader-emblem\\dist\\webizen-loader-emblem.10d",
+    "path": "\\/?/<workspace>/poiesis/webizen-loader-emblem/dist/webizen-loader-emblem.10d",
     "sha256": "33f83315e9c4b48035be032fe7bf2460d30fea3da335b86d0a67ae5ded0255c6"
   },
   "textures": {

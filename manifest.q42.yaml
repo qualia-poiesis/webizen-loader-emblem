@@ -1,38 +1,70 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/webizen-loader-emblem"
-"@type": "HypermediaAssetManifest"
-name: "webizen-loader-emblem"
-slug: "webizen-loader-emblem"
-title: "Webizen Human-Centric Sanctuary Kinetic Emblem"
-domain: "made_world"
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qdb: https://ns.civics.au/qualiadb/core#
+  dcterms: http://purl.org/dc/terms/
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+schema: yaml-ld-q42/v2
+'@id': https://qualia.poiesis.org/entities/webizen-loader-emblem
+'@type': HypermediaAssetManifest
+name: webizen-loader-emblem
+slug: webizen-loader-emblem
+title: Webizen Human-Centric Sanctuary Kinetic Emblem
+domain: made_world
 fiction: false
 export_ai_tools: true
-dcterms:title: "Webizen Human-Centric Sanctuary Kinetic Emblem"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Webizen Human-Centric Sanctuary Kinetic Emblem
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
 computational_strata:
-  L0: "continuum_contact_ground_or_plinth_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+  L0: continuum_contact_ground_or_plinth_m64
+  L1: skl2_articulated_joint_tree
+  L2: soft_tissue_or_mechanism_mrp1
+  L3: material_chemistry_bsdf
+  L4: cellular_or_service_hygiene_layer
+  L5: ecological_or_civic_socket_graph
+  L6_QuantumPhysics: principled_bsdf_photonic_pbr_and_emf_coupling
 artifacts:
-  hmc: "dist/webizen-loader-emblem.hmc"
-  primary_10d: "dist/webizen-loader-emblem-pbr.10d"
-  gtop_q42: "dist/webizen-loader-emblem-gtop.q42"
-  lore_q42: "dist/artefact.q42"
+  hmc: dist/webizen-loader-emblem.hmc
+  primary_10d: dist/webizen-loader-emblem-pbr.10d
+  lore_q42: dist/artefact.q42
+  gtop_cborld: dist/webizen-loader-emblem.gtop.cborld
+  custodianship_n3: source/custodianship.n3
+  derivatives:
+  - dist/derivatives/film.10d
+  - dist/derivatives/game.10d
+  - dist/derivatives/cartoon.10d
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M0
 provenance:
-  was_derived_from: "urn:sha256:096b69afbc41179d2f7e0a327908751f6d7be4f876717fb22933d09320637fe0"
-  pre_upgrade_sha256: "096b69afbc41179d2f7e0a327908751f6d7be4f876717fb22933d09320637fe0"
+  was_derived_from: urn:sha256:096b69afbc41179d2f7e0a327908751f6d7be4f876717fb22933d09320637fe0
+  pre_upgrade_sha256: 096b69afbc41179d2f7e0a327908751f6d7be4f876717fb22933d09320637fe0
+spatial_boundaries:
+  aabb_min_m:
+  - -0.6832
+  - 0.0
+  - -0.6592
+  aabb_max_m:
+  - 0.6832
+  - 1.4928
+  - 0.6592
+  coordinate_frame: right_handed_y_up_meters
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+human_review_status: PENDING_HUMAN_REVIEW
