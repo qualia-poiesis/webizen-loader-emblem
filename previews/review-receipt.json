@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 63424,
-    "path": "\\\\?\\C:\\github\\poiesis\\webizen-loader-emblem\\dist\\webizen-loader-emblem.10d",
+    "path": "webizen-loader-emblem/dist/webizen-loader-emblem.10d",
     "sha256": "295a254e1127e3286826393de9534474e10d554eaac7b56435cc7d80679a8e53"
   },
   "textures": {
     "asset_key": "outputs/webizen-loader-emblem.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\webizen-loader-emblem\\dist\\webizen-loader-emblem.hmc",
+    "hmc_path": "webizen-loader-emblem/dist/webizen-loader-emblem.hmc",
     "hmc_sha256": "f86a19a722d0cff09bc4ebbc771d62059cb76ef553b92be87b315e751a4bd811",
     "requested": 0,
     "resident": 0
